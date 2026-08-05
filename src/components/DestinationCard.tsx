@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useAuthStore } from "../store/useAuthStore";
 import { useFavoritesStore } from "../store/useFavoritesStore";
+import { useToastStore } from "../store/useToastStore";
 import type { Destination } from "../types/destination.types";
 
 interface DestinationCardProps {
@@ -22,22 +23,42 @@ export default function DestinationCard({
     (state) => state.removeFavorite,
   );
 
-  const isFavorite = useFavoritesStore((state) =>
-    state.isFavorite(destination.id),
+  const isFavorite = useFavoritesStore(
+    (state) =>
+      state.isFavorite(destination.id),
+  );
+
+  const showToast = useToastStore(
+    (state) => state.showToast,
   );
 
   function handleFavorite() {
     if (!isAuthenticated) {
-      alert("Primero debes iniciar sesión.");
+      showToast(
+        "Primero debes iniciar sesión.",
+        "warning",
+      );
+
       return;
     }
 
     if (isFavorite) {
       removeFavorite(destination.id);
+
+      showToast(
+        "Destino eliminado de favoritos.",
+        "info",
+      );
+
       return;
     }
 
     addFavorite(destination);
+
+    showToast(
+      "Destino agregado a favoritos.",
+      "success",
+    );
   }
 
   return (

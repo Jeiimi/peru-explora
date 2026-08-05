@@ -8,7 +8,7 @@ Perú Explora es una aplicación web que permite conocer algunos de los principa
 
 # 📷 Vista previa
 
-> Aquí colocaré algunas capturas del proyecto cuando esté desplegado.
+> Captura del inicio del proyecto.
 
 ![Vista del proyecto](./public/screenshot-home.png)
 

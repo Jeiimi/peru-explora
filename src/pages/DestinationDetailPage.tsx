@@ -2,6 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import { destinations } from "../data/destinations";
 import { useAuthStore } from "../store/useAuthStore";
 import { useFavoritesStore } from "../store/useFavoritesStore";
+import { useToastStore } from "../store/useToastStore";
 import WeatherCard from "../components/WeatherCard";
 import DestinationMap from "../components/DestinationMap";
 
@@ -28,6 +29,10 @@ export default function DestinationDetailPage() {
     destination ? state.isFavorite(destination.id) : false,
   );
 
+  const showToast = useToastStore(
+    (state) => state.showToast,
+  );
+
   if (!destination) {
     return (
       <div className="page">
@@ -47,19 +52,36 @@ export default function DestinationDetailPage() {
   }
 
   function handleFavorite() {
-    if (!destination) return;
+    if (!destination) {
+      return;
+    }
 
     if (!isAuthenticated) {
-      alert("Primero debes iniciar sesión.");
+      showToast(
+        "Primero debes iniciar sesión.",
+        "warning",
+      );
+
       return;
     }
 
     if (isFavorite) {
       removeFavorite(destination.id);
+
+      showToast(
+        "Destino eliminado de favoritos.",
+        "info",
+      );
+
       return;
     }
 
     addFavorite(destination);
+
+    showToast(
+      "Destino agregado a favoritos.",
+      "success",
+    );
   }
 
   return (
