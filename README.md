@@ -17,7 +17,11 @@ Este proyecto se le dedico a mis padres y mi pareja que gracias a sus diferentes
 > Captura del inicio del proyecto.
 
 ![Primera vista del proyecto](./public/screenshot-home.png)
+
+> Captura del final del proyecto.
+
 ![Ultima vista del proyecto](./public/screenshot-home-ultimate.png)
+
 ---
 
 # 🚀 Funcionalidades
