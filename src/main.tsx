@@ -5,7 +5,9 @@ import App from "./App";
 import "leaflet/dist/leaflet.css";
 import "./styles/global.css";
 
-ReactDOM.createRoot(document.getElementById("root")!).render(
+ReactDOM.createRoot(
+  document.getElementById("root")!,
+).render(
   <React.StrictMode>
     <BrowserRouter>
       <App />
