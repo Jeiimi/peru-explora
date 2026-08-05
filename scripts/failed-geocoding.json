@@ -1,0 +1,32 @@
+[
+  {
+    "destination": "Canon del Colca Peru",
+    "fileName": "canon-del-colca.webp",
+    "message": "No se encontró una ubicación."
+  },
+  {
+    "destination": "Nevado Pastoruri Peru",
+    "fileName": "nevado-pastoruri.webp",
+    "message": "No se encontró una ubicación."
+  },
+  {
+    "destination": "Catarata Ahuashiyacu Peru",
+    "fileName": "catarata-ahuashiyacu.webp",
+    "message": "No se encontró una ubicación."
+  },
+  {
+    "destination": "Rio Amazonas Iquitos Peru",
+    "fileName": "rio-amazonas-iquitos.webp",
+    "message": "No se encontró una ubicación."
+  },
+  {
+    "destination": "Bosque de Piedras de Huayllay Peru",
+    "fileName": "bosque-de-piedras-de-huayllay.webp",
+    "message": "No se encontró una ubicación."
+  },
+  {
+    "destination": "Bosque de Piedras Cumbemayo Peru",
+    "fileName": "bosque-de-piedras-cumbemayo.webp",
+    "message": "No se encontró una ubicación."
+  }
+]

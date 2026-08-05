@@ -11,6 +11,6 @@ export interface Destination {
   description: string;
   image: string;
   category: DestinationCategory;
-  latitude: number;
-  longitude: number;
+  latitude?: number;
+  longitude?: number;
 }

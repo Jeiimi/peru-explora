@@ -113,10 +113,18 @@ export default function DestinationDetailPage() {
 
             <h2>Ubicación</h2>
 
-            <ul className="destination-detail__list">
-              <li>Latitud: {destination.latitude}</li>
-              <li>Longitud: {destination.longitude}</li>
-            </ul>
+            {destination.latitude !== undefined &&
+            destination.longitude !== undefined ? (
+              <ul className="destination-detail__list">
+                <li>Latitud: {destination.latitude}</li>
+                <li>Longitud: {destination.longitude}</li>
+              </ul>
+            ) : (
+              <p>
+                Las coordenadas de este destino serán agregadas
+                próximamente.
+              </p>
+            )}
 
             <button
               className={
@@ -132,15 +140,29 @@ export default function DestinationDetailPage() {
                 : "Guardar como favorito"}
             </button>
 
-            <WeatherCard
-              latitude={destination.latitude}
-              longitude={destination.longitude}
-            />
-            <DestinationMap
-              name={destination.name}
-              latitude={destination.latitude}
-              longitude={destination.longitude}
-            />
+            {destination.latitude !== undefined &&
+            destination.longitude !== undefined ? (
+              <>
+                <WeatherCard
+                  latitude={destination.latitude}
+                  longitude={destination.longitude}
+                />
+
+                <DestinationMap
+                  name={destination.name}
+                  latitude={destination.latitude}
+                  longitude={destination.longitude}
+                />
+              </>
+            ) : (
+              <section className="empty-state destination-location-pending">
+                <h2>Clima y mapa próximamente</h2>
+
+                <p>
+                  Estamos completando las coordenadas de este destino.
+                </p>
+              </section>
+            )}
           </div>
         </article>
       </div>

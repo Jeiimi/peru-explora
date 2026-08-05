@@ -125,13 +125,33 @@ export default function Navbar() {
           )}
 
           <button
-            className="navbar__theme"
+            className={`theme-toggle ${
+              theme === "dark" ? "theme-toggle--dark" : ""
+            }`}
             type="button"
             onClick={toggleTheme}
+            aria-label={
+              theme === "light"
+                ? "Activar modo oscuro"
+                : "Activar modo claro"
+            }
+            title={
+              theme === "light"
+                ? "Activar modo oscuro"
+                : "Activar modo claro"
+            }
           >
-            {theme === "light"
-              ? "🌙 Oscuro"
-              : "☀️ Claro"}
+            <span className="theme-toggle__sun" aria-hidden="true">
+              ☀
+            </span>
+
+            <span className="theme-toggle__moon" aria-hidden="true">
+              ☾
+            </span>
+
+            <span className="theme-toggle__thumb" aria-hidden="true">
+              {theme === "light" ? "☀" : "☾"}
+            </span>
           </button>
 
           {!isAuthenticated ? (

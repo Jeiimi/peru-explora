@@ -1,0 +1,257 @@
+{
+  "machu-picchu": {
+    "latitude": -13.164341,
+    "longitude": -72.5450094,
+    "displayName": "Ciudadela de Machu Picchu, Circuit 1, San Miguel, Intihuatana, Machupicchu, Urubamba, Cusco, 08680, Perú"
+  },
+  "lago-titicaca": {
+    "latitude": -15.7669617,
+    "longitude": -69.688863,
+    "displayName": "Lago Titicaca (Sector peruano), Puno, 21000, Perú"
+  },
+  "lineas-de-nazca": {
+    "latitude": -14.6985988,
+    "longitude": -75.1312495,
+    "displayName": "Lineas de Nasca, San Miguel de la Pascana, El Ingenio, Nasca, Ica, 11350, Perú"
+  },
+  "montana-de-siete-colores": {
+    "latitude": -13.8678515,
+    "longitude": -71.3029783,
+    "displayName": "Winikunka, Cusipata, Quispicanchi, Cusco, Perú"
+  },
+  "reserva-nacional-de-paracas": {
+    "latitude": -14.1232436,
+    "longitude": -76.26315,
+    "displayName": "Reserva Nacional de Paracas, Ica, Perú"
+  },
+  "centro-historico-de-arequipa": {
+    "latitude": -16.3996777,
+    "longitude": -71.5368774,
+    "displayName": "Centro Histórico de la Ciudad de Arequipa, Arequipa, Perú"
+  },
+  "kuelap": {
+    "latitude": -6.4231029,
+    "longitude": -77.9107207,
+    "displayName": "Kuelap, Tingo, Luya, Amazonas, Perú"
+  },
+  "huacachina": {
+    "latitude": -14.0875914,
+    "longitude": -75.7630553,
+    "displayName": "Huacachina, Ica, Perú"
+  },
+  "parque-nacional-huascaran": {
+    "latitude": -9.4257302,
+    "longitude": -77.3730625,
+    "displayName": "Parque Nacional Huascarán, Áncash, Perú"
+  },
+  "choquequirao": {
+    "latitude": -13.1802674,
+    "longitude": -72.9869787,
+    "displayName": "Parque Arqueológico Nacional de Vilcabamba, Cusco, 08645, Perú"
+  },
+  "sacsayhuaman": {
+    "latitude": -13.4833884,
+    "longitude": -71.9717019,
+    "displayName": "Parque Arqueológico Nacional de Sacsayhuaman, Distrito de Cusco, Cusco, Perú"
+  },
+  "valle-sagrado": {
+    "latitude": -13.3593912,
+    "longitude": -72.0152012,
+    "displayName": "Valle Sagrado de los Incas, Cusco, Perú"
+  },
+  "moray-cusco": {
+    "latitude": -13.5195272,
+    "longitude": -71.9816053,
+    "displayName": "Moray, Santa Clara, Santa Ana, Cuzco, Distrito de Cusco, Cusco, 08001, Perú"
+  },
+  "salineras-de-maras": {
+    "latitude": -13.3000819,
+    "longitude": -72.1562363,
+    "displayName": "Salineras de Maras, Pichingoto, Maras, Urubamba, Cusco, Perú"
+  },
+  "ollantaytambo": {
+    "latitude": -13.2586458,
+    "longitude": -72.2636012,
+    "displayName": "Ollantaytambo, Urubamba, Cusco, 08675, Perú"
+  },
+  "pisac": {
+    "latitude": -13.4210472,
+    "longitude": -71.850496,
+    "displayName": "Pisac, Calca, Cusco, 08106, Perú"
+  },
+  "laguna-humantay": {
+    "latitude": -13.3795485,
+    "longitude": -72.5846643,
+    "displayName": "Humantay Ccocha, Mollepata, Anta, Cusco, Perú"
+  },
+  "cordillera-huayhuash": {
+    "latitude": -10.2776444,
+    "longitude": -76.9133604,
+    "displayName": "Cordillera Huayhuash, Copa, Cajatambo, Lima, Perú"
+  },
+  "laguna-69": {
+    "latitude": -9.0103452,
+    "longitude": -77.6120395,
+    "displayName": "Laguna 69, Yungay, Áncash, Perú"
+  },
+  "chavin-de-huantar": {
+    "latitude": -9.5937481,
+    "longitude": -77.1779162,
+    "displayName": "Sitio Arqueológico de Chavín, Cochas, Chavín de Huántar, Huari, Áncash, Perú"
+  },
+  "chan-chan": {
+    "latitude": -8.1059601,
+    "longitude": -79.0737533,
+    "displayName": "Chan Chan, Huanchaco, Trujillo, La Libertad, Perú"
+  },
+  "huaca-de-la-luna": {
+    "latitude": -8.1335829,
+    "longitude": -78.9908529,
+    "displayName": "Huaca de la Luna, LI-1085, Moche, Trujillo, La Libertad, 13007, Perú"
+  },
+  "museo-tumbas-reales-de-sipan": {
+    "latitude": -6.705036,
+    "longitude": -79.8993239,
+    "displayName": "Museo Tumbas Reales de Sipan, 895, Juan Pablo Vizcardo y Guzmán, Lambayeque, 14013, Perú"
+  },
+  "catarata-de-gocta": {
+    "latitude": -6.0231208,
+    "longitude": -77.8869851,
+    "displayName": "Catarata del Gocta, San Carlos, Bongará, Amazonas, Perú"
+  },
+  "laguna-azul-tarapoto": {
+    "latitude": -6.4991157,
+    "longitude": -76.3543776,
+    "displayName": "Para ir a laguna Azul y Pishurayacu, Guillermo Sisley Reátegui, Tarapoto, La Banda, La Banda de Shilcayo, San Martín, 22200, Perú"
+  },
+  "reserva-nacional-pacaya-samiria": {
+    "latitude": -5.3089375,
+    "longitude": -74.9631727,
+    "displayName": "Reserva Nacional Pacaya Samiria, Perú"
+  },
+  "iquitos": {
+    "latitude": -3.749365,
+    "longitude": -73.2444145,
+    "displayName": "Iquitos, Maynas, Loreto, 16002, Perú"
+  },
+  "reserva-nacional-tambopata": {
+    "latitude": -12.8384379,
+    "longitude": -69.184041,
+    "displayName": "Reserva Nacional Tambopata, Madre de Dios, Perú"
+  },
+  "parque-nacional-del-manu": {
+    "latitude": -12.2608688,
+    "longitude": -71.484179,
+    "displayName": "Parque Nacional del Manu, 17001, Perú"
+  },
+  "puerto-maldonado": {
+    "latitude": -12.5938633,
+    "longitude": -69.1866773,
+    "displayName": "Puerto Maldonado, Tambopata, Madre de Dios, Perú"
+  },
+  "marcahuasi": {
+    "latitude": -11.786071,
+    "longitude": -76.5747816,
+    "displayName": "Meseta de Marcahuasi, San Pedro de Casta, Huarochirí, Lima, Perú"
+  },
+  "lomas-de-lachay": {
+    "latitude": -11.3764285,
+    "longitude": -77.3581497,
+    "displayName": "Reserva Nacional de Lachay, Huacho, Huaura, Lima, Perú"
+  },
+  "ciudad-sagrada-de-caral": {
+    "latitude": -10.8953135,
+    "longitude": -77.5208831,
+    "displayName": "Ciudad Sagrada de Caral, LM-551, Supe, Barranca, Lima, Perú"
+  },
+  "santuario-arqueologico-de-pachacamac": {
+    "latitude": -12.2556944,
+    "longitude": -76.9068412,
+    "displayName": "Museo de Sitio y Santuario Arqueológico de Pachacámac, Antigua Panamericana Sur, Julio César Tello, Lurín, Lima, Lima Metropolitana, Lima, 15841, Perú"
+  },
+  "barranco-lima": {
+    "latitude": -12.143959,
+    "longitude": -77.0202681,
+    "displayName": "Barranco, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "costa-verde-lima": {
+    "latitude": -12.0797824,
+    "longitude": -77.1104999,
+    "displayName": "Costa Verde, Chepén, San Miguel, Lima, Lima Metropolitana, Lima, 15087, Perú"
+  },
+  "plaza-mayor-de-lima": {
+    "latitude": -12.0459345,
+    "longitude": -77.030566,
+    "displayName": "Plaza Mayor de Lima, Urbanización Cercado de Lima, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "islas-ballestas": {
+    "latitude": -13.7359794,
+    "longitude": -76.3944134,
+    "displayName": "Islas Ballestas, Perú"
+  },
+  "candelabro-de-paracas": {
+    "latitude": -13.8015323,
+    "longitude": -76.3164321,
+    "displayName": "Paisaje Cultural El Candelabro de Paracas, Puerto General San Martin, Paracas, Pisco, Ica, Perú"
+  },
+  "tacna": {
+    "latitude": -18.01386,
+    "longitude": -70.2511032,
+    "displayName": "Tacna, 23001, Perú"
+  },
+  "arco-parabolico-tacna": {
+    "latitude": -18.0135859,
+    "longitude": -70.2506505,
+    "displayName": "Arco Parabólico, Avenida San Martín, Villa Militar, Las Buganvillas, Jesús María, Tacna, 23001, Perú"
+  },
+  "punta-sal-tumbes": {
+    "latitude": -3.9798527,
+    "longitude": -80.9744215,
+    "displayName": "Punta Sal, Canoas de Punta Sal, Contralmirante Villar, Tumbes, Perú"
+  },
+  "mancora-piura": {
+    "latitude": -4.1551963,
+    "longitude": -81.0061242,
+    "displayName": "Máncora, Talara, Piura, Perú"
+  },
+  "manglares-de-tumbes": {
+    "latitude": -3.4256489,
+    "longitude": -80.2690966,
+    "displayName": "Santuario Nacional Los Manglares de Tumbes, Zarumilla, Tumbes, Perú"
+  },
+  "ayacucho": {
+    "latitude": -14,
+    "longitude": -74,
+    "displayName": "Ayacucho, Perú"
+  },
+  "pampa-de-quinua": {
+    "latitude": -13.0343079,
+    "longitude": -74.1157342,
+    "displayName": "Santuario Histórico de la Pampa de Ayacucho, Nueva Esperanza, Quinua, Huamanga, Ayacucho, Perú"
+  },
+  "vilcashuaman": {
+    "latitude": -13.6530968,
+    "longitude": -73.9538315,
+    "displayName": "Vilcas Huaman, Vilcas Huamán, Ayacucho, Perú"
+  },
+  "complejo-arqueologico-de-wari": {
+    "latitude": -13.0613056,
+    "longitude": -74.1980323,
+    "displayName": "Complejo Arqueológico Wari, Ruinas Museo Wari, Pacaycasa, Ayacucho, Perú"
+  },
+  "ventanillas-de-otuzco": {
+    "latitude": -7.1253169,
+    "longitude": -78.4578802,
+    "displayName": "Ventanillas de Otuzco, Baños - Otuzco, Tartar Chico, Los Baños del Inca, Cajamarca, 06000, Perú"
+  },
+  "banos-del-inca-cajamarca": {
+    "latitude": -7.1637846,
+    "longitude": -78.4647758,
+    "displayName": "Baños del Inca, Los Baños del Inca, Cajamarca, 06003, Perú"
+  },
+  "fortaleza-de-paramonga": {
+    "latitude": -10.6551168,
+    "longitude": -77.8351602,
+    "displayName": "La Fortaleza, Paramonga, Barranca, Lima, 15178, Perú"
+  }
+}
