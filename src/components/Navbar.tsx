@@ -64,7 +64,7 @@ export default function Navbar() {
           to="/"
           onClick={closeMenu}
         >
-          🇵🇪 Perú Explora
+          🇵🇪 Explora Nuestro Perú
         </NavLink>
 
         <button
