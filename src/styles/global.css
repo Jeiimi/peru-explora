@@ -2332,3 +2332,133 @@ ACCESIBILIDAD: REDUCIR MOVIMIENTO
     height: 320px;
   }
 }
+
+.footer {
+
+  margin-top: 80px;
+
+  color: white;
+
+  background: linear-gradient(
+      180deg,
+      #0f172a,
+      #020617
+  );
+
+}
+
+.footer__content{
+
+  display:grid;
+
+  grid-template-columns:
+      2fr
+      1fr
+      1fr
+      1fr;
+
+  gap:40px;
+
+  padding:60px 0;
+
+}
+
+.footer__brand h2{
+
+  margin-bottom:18px;
+
+  color:#fff;
+
+}
+
+.footer__brand p{
+
+  max-width:380px;
+
+  color:#cbd5e1;
+
+  line-height:1.8;
+
+}
+
+.footer h3{
+
+  margin-bottom:18px;
+
+  color:white;
+
+}
+
+.footer__links,
+
+.footer__tech,
+
+.footer__contact{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:12px;
+
+}
+
+.footer a{
+
+  color:#cbd5e1;
+
+  transition:.2s;
+
+}
+
+.footer a:hover{
+
+  color:white;
+
+}
+
+.footer span{
+
+  color:#94a3b8;
+
+}
+
+.footer__bottom{
+
+  padding:22px;
+
+  color:#94a3b8;
+
+  text-align:center;
+
+  border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+@media(max-width:900px){
+
+.footer__content{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.footer__content{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+.footer__brand p{
+
+margin:auto;
+
+}
+
+}

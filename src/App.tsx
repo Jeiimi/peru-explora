@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import Navbar from "./components/Navbar";
 import Toast from "./components/Toast";
+import Footer from "./components/Footer";
 import AppRouter from "./routes/AppRouter";
 import { useThemeStore } from "./store/useThemeStore";
 
@@ -18,9 +19,13 @@ function App() {
 
   return (
     <>
-      <Navbar />
-      <AppRouter />
-      <Toast />
+        <Navbar />
+
+        <AppRouter />
+
+        <Footer />
+
+        <Toast />
     </>
   );
 }

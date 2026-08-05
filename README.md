@@ -6,12 +6,18 @@ Perú Explora es una aplicación web que permite conocer algunos de los principa
 
 ---
 
+## ❤️ Dedicatoria
+
+Este proyecto se le dedico a mis padres y mi pareja que gracias a sus diferentes dispositivos pude verificar cada una de las mejoras realizadas en mi proyecto , a mi profesor que gracias a su tolerancia y responsabilidad pude enfrentar este reto solo y a mi hermano que gracias a su dedicacion artisiticas supe que colores meterle a mi proyecto.
+
+---
+
 # 📷 Vista previa
 
 > Captura del inicio del proyecto.
 
-![Vista del proyecto](./public/screenshot-home.png)
-
+![Primera vista del proyecto](./public/screenshot-home.png)
+![Ultima vista del proyecto](./public/screenshot-home-ultimate.png)
 ---
 
 # 🚀 Funcionalidades
@@ -46,23 +52,6 @@ Perú Explora es una aplicación web que permite conocer algunos de los principa
 
 # 📂 Estructura del proyecto
 
-src
-│   |||
-├── assets
-├── components
-├── data
-├── hooks
-├── pages
-├── routes
-├── services
-├── store
-├── styles
-├── types
-├── utils
-│|
-├── App.tsx
-└── main.tsx
-
 Cada carpeta tiene una responsabilidad específica para mantener el proyecto organizado y facilitar su mantenimiento.
 
 ---
@@ -72,7 +61,7 @@ Cada carpeta tiene una responsabilidad específica para mantener el proyecto org
 Clonar el repositorio
 
 '''bash
-git clone https://github.com/TU-USUARIO/peru-explora.git
+git clone https://github.com/Jeiimi/peru-explora.git
 '''
 
 Ingresar a la carpeta
@@ -185,8 +174,7 @@ Con este proyecto pude reforzar conocimientos sobre:
 
 # 👨‍💻 Autor
 
-**Jeremi Armando Gonzalas Rueda
-**
+Jeremi Armando Gonzalas Rueda
 
 Proyecto desarrollado como trabajo final del curso de Fronted.
 
