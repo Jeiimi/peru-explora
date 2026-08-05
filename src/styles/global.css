@@ -792,16 +792,138 @@ p {
 /*CLIMA*/
 
 .weather-card {
-  margin-top: 28px;
-  padding: 24px;
-  color: var(--color-text);
+  position: relative;
+  min-height: 100%;
+  overflow: hidden;
+  color: #ffffff;
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 14px;
-  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  border-radius: 22px;
+  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.16);
 }
 
-.weather-card__heading {
+.weather-card__sky {
+  position: relative;
+  min-height: 360px;
+  overflow: hidden;
+  padding: 28px;
+  background:
+    linear-gradient(
+      145deg,
+      #38bdf8,
+      #2563eb
+    );
+}
+
+.weather-card--clear-day .weather-card__sky {
+  background:
+    radial-gradient(
+      circle at 78% 18%,
+      rgba(255, 255, 255, 0.38),
+      transparent 20%
+    ),
+    linear-gradient(
+      145deg,
+      #38bdf8 0%,
+      #2563eb 60%,
+      #1d4ed8 100%
+    );
+}
+
+.weather-card--clear-night .weather-card__sky {
+  background:
+    radial-gradient(
+      circle at 80% 16%,
+      rgba(255, 255, 255, 0.16),
+      transparent 18%
+    ),
+    linear-gradient(
+      145deg,
+      #172554,
+      #0f172a 60%,
+      #020617
+    );
+}
+
+.weather-card--cloudy .weather-card__sky {
+  background:
+    linear-gradient(
+      145deg,
+      #64748b,
+      #334155 60%,
+      #1e293b
+    );
+}
+
+.weather-card--rainy .weather-card__sky {
+  background:
+    linear-gradient(
+      145deg,
+      #475569,
+      #1e3a5f 55%,
+      #0f172a
+    );
+}
+
+.weather-card--stormy .weather-card__sky {
+  background:
+    linear-gradient(
+      145deg,
+      #312e81,
+      #1e1b4b 55%,
+      #020617
+    );
+}
+
+.weather-card--foggy .weather-card__sky {
+  background:
+    linear-gradient(
+      145deg,
+      #94a3b8,
+      #64748b 55%,
+      #475569
+    );
+}
+
+.weather-card__sky-decoration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.weather-cloud {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.2);
+  font-size: 110px;
+  line-height: 1;
+  filter: blur(1px);
+  animation: moveCloud 16s ease-in-out infinite alternate;
+}
+
+.weather-cloud--one {
+  top: 65px;
+  right: -25px;
+}
+
+.weather-cloud--two {
+  bottom: 25px;
+  left: -35px;
+  font-size: 145px;
+  opacity: 0.45;
+  animation-delay: -5s;
+}
+
+.weather-card--clear-day .weather-cloud {
+  opacity: 0.25;
+}
+
+.weather-card--clear-night .weather-cloud {
+  opacity: 0.18;
+}
+
+.weather-card__top {
+  position: relative;
+  z-index: 2;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -809,46 +931,219 @@ p {
 }
 
 .weather-card__label {
-  margin-bottom: 4px;
-  color: var(--color-text-secondary);
-  font-size: 14px;
+  margin-bottom: 5px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
   font-weight: 800;
+  letter-spacing: 1px;
   text-transform: uppercase;
 }
 
-.weather-card__heading h2 {
+.weather-card__time {
   margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+}
+
+.weather-card__main-icon {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  place-items: center;
+  background-color: rgba(255, 255, 255, 0.17);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 24px;
+  font-size: 43px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.18);
+}
+
+.weather-card__main {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  min-height: 235px;
+  align-items: flex-end;
 }
 
 .weather-card__temperature {
   margin: 0;
-  color: var(--color-primary);
-  font-size: 44px;
+  color: #ffffff;
+  font-size: clamp(68px, 8vw, 96px);
   font-weight: 800;
+  letter-spacing: -5px;
+  line-height: 0.95;
+  text-shadow: 0 8px 20px rgba(15, 23, 42, 0.22);
 }
 
-.weather-card__grid {
+.weather-card__main h2 {
+  margin: 12px 0 5px;
+  color: #ffffff;
+  font-size: 25px;
+}
+
+.weather-card__feels {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 15px;
+}
+
+.weather-card__details {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  margin-top: 24px;
+  gap: 12px;
+  padding: 20px;
+  color: var(--color-text);
+  background-color: var(--color-surface);
 }
 
-.weather-card__item {
+.weather-detail {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 10px;
   padding: 14px;
   background-color: var(--color-surface-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: 13px;
+}
+
+.weather-detail__icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  place-items: center;
+  background-color: var(--color-surface);
   border-radius: 10px;
+  font-size: 18px;
 }
 
-.weather-card__item span {
+.weather-detail div {
+  min-width: 0;
+}
+
+.weather-detail div > span {
   display: block;
-  margin-bottom: 6px;
+  margin-bottom: 3px;
   color: var(--color-text-secondary);
-  font-size: 14px;
+  font-size: 11px;
 }
 
-.weather-card__item strong {
+.weather-detail strong {
   display: block;
+  overflow: hidden;
+  font-size: 14px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.weather-card__updated {
+  margin: 0;
+  padding: 0 20px 18px;
+  color: var(--color-text-secondary);
+  background-color: var(--color-surface);
+  font-size: 11px;
+  text-align: center;
+}
+
+/* Lluvia animada */
+
+.weather-rain {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.weather-rain span {
+  position: absolute;
+  top: -40px;
+  width: 2px;
+  height: 28px;
+  background-color: rgba(255, 255, 255, 0.45);
+  transform: rotate(12deg);
+  animation: weatherRain 1.15s linear infinite;
+}
+
+.weather-rain span:nth-child(1) {
+  left: 12%;
+}
+
+.weather-rain span:nth-child(2) {
+  left: 28%;
+  animation-delay: -0.3s;
+}
+
+.weather-rain span:nth-child(3) {
+  left: 44%;
+  animation-delay: -0.7s;
+}
+
+.weather-rain span:nth-child(4) {
+  left: 61%;
+  animation-delay: -0.15s;
+}
+
+.weather-rain span:nth-child(5) {
+  left: 77%;
+  animation-delay: -0.5s;
+}
+
+.weather-rain span:nth-child(6) {
+  left: 91%;
+  animation-delay: -0.85s;
+}
+
+@keyframes moveCloud {
+  from {
+    transform: translateX(-12px);
+  }
+
+  to {
+    transform: translateX(18px);
+  }
+}
+
+@keyframes weatherRain {
+  from {
+    transform:
+      translateY(-20px)
+      rotate(12deg);
+  }
+
+  to {
+    transform:
+      translateY(440px)
+      rotate(12deg);
+  }
+}
+
+@media (max-width: 650px) {
+  .weather-card__sky {
+    min-height: 330px;
+    padding: 22px;
+  }
+
+  .weather-card__main-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    font-size: 36px;
+  }
+
+  .weather-card__temperature {
+    font-size: 72px;
+  }
+
+  .weather-card__details {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .weather-detail {
+    padding: 13px;
+  }
 }
 
 /*MAPA*/
@@ -1645,4 +1940,395 @@ ACCESIBILIDAD: REDUCIR MOVIMIENTO
 
 .destination-location-pending {
   margin-top: 28px;
+}
+
+.destination-page {
+  min-height: calc(100vh - 72px);
+  padding: 38px 0 80px;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(220, 38, 38, 0.08),
+      transparent 30%
+    ),
+    var(--color-background);
+}
+
+.destination-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 24px;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.destination-breadcrumb a {
+  transition: color 0.2s ease;
+}
+
+.destination-breadcrumb a:hover {
+  color: var(--color-primary);
+}
+
+.destination-breadcrumb strong {
+  overflow: hidden;
+  max-width: 300px;
+  color: var(--color-text);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.destination-hero-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(380px, 0.85fr);
+  overflow: hidden;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.14);
+}
+
+.destination-hero-card__media {
+  position: relative;
+  min-height: 570px;
+  overflow: hidden;
+}
+
+.destination-hero-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.destination-hero-card:hover
+  .destination-hero-card__media img {
+  transform: scale(1.035);
+}
+
+.destination-hero-card__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      to top,
+      rgba(15, 23, 42, 0.88) 0%,
+      rgba(15, 23, 42, 0.18) 48%,
+      transparent 75%
+    );
+}
+
+.destination-hero-card__category {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  padding: 8px 13px;
+  color: #ffffff;
+  background-color: rgba(220, 38, 38, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+  backdrop-filter: blur(8px);
+}
+
+.destination-hero-card__image-title {
+  position: absolute;
+  right: 30px;
+  bottom: 30px;
+  left: 30px;
+  color: #ffffff;
+}
+
+.destination-hero-card__image-title p {
+  margin-bottom: 7px;
+  color: #fecaca;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.destination-hero-card__image-title h2 {
+  max-width: 600px;
+  margin: 0;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.06;
+}
+
+.destination-hero-card__content {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 48px;
+}
+
+.destination-hero-card__eyebrow {
+  margin-bottom: 9px;
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.destination-hero-card__content h1 {
+  margin-bottom: 14px;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.04;
+}
+
+.destination-hero-card__region {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 22px;
+  color: var(--color-text-secondary);
+  font-weight: 700;
+}
+
+.destination-hero-card__description {
+  margin-bottom: 28px;
+  color: var(--color-text-secondary);
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.destination-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.destination-info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 14px;
+  background-color: var(--color-surface-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: 13px;
+}
+
+.destination-info-item__icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  place-items: center;
+  background-color: var(--color-surface);
+  border-radius: 10px;
+  font-size: 17px;
+}
+
+.destination-info-item div {
+  min-width: 0;
+}
+
+.destination-info-item div > span {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--color-text-secondary);
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.destination-info-item strong {
+  display: block;
+  overflow: hidden;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.destination-coordinates {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.destination-coordinates div {
+  padding: 12px 14px;
+  background-color: var(--color-background);
+  border: 1px dashed var(--color-border);
+  border-radius: 11px;
+}
+
+.destination-coordinates span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--color-text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.destination-coordinates strong {
+  font-size: 14px;
+}
+
+.destination-hero-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.destination-favorite-button {
+  gap: 9px;
+}
+
+.destination-favorite-button span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* Clima y mapa debajo del bloque principal */
+
+.destination-extras {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: stretch;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.destination-extras .weather-card,
+.destination-extras .map-section {
+  height: 100%;
+  margin-top: 0;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.1);
+}
+
+.destination-extras .weather-card {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.destination-extras .destination-map {
+  height: 420px;
+}
+
+.destination-location-pending {
+  margin-top: 28px;
+}
+
+.empty-state__icon {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 46px;
+}
+
+
+@media (max-width: 1000px) {
+  .destination-hero-card {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-hero-card__media {
+    min-height: 500px;
+  }
+
+  .destination-hero-card__content {
+    padding: 38px;
+  }
+
+  .destination-extras {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-extras .destination-map {
+    height: 440px;
+  }
+}
+
+@media (max-width: 650px) {
+  .destination-page {
+    padding: 24px 0 54px;
+  }
+
+  .destination-breadcrumb {
+    margin-bottom: 18px;
+    font-size: 12px;
+  }
+
+  .destination-breadcrumb strong {
+    max-width: 170px;
+  }
+
+  .destination-hero-card {
+    border-radius: 18px;
+  }
+
+  .destination-hero-card__media {
+    min-height: 390px;
+  }
+
+  .destination-hero-card__category {
+    top: 16px;
+    left: 16px;
+  }
+
+  .destination-hero-card__image-title {
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+  }
+
+  .destination-hero-card__image-title h2 {
+    font-size: 31px;
+  }
+
+  .destination-hero-card__content {
+    padding: 28px 22px;
+  }
+
+  .destination-hero-card__content h1 {
+    font-size: 36px;
+  }
+
+  .destination-hero-card__description {
+    font-size: 16px;
+  }
+
+  .destination-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-info-item strong {
+    white-space: normal;
+  }
+
+  .destination-coordinates {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-hero-card__actions {
+    flex-direction: column;
+  }
+
+  .destination-hero-card__actions .button {
+    width: 100%;
+  }
+
+  .destination-extras {
+    gap: 18px;
+    margin-top: 18px;
+  }
+
+  .destination-extras .weather-card,
+  .destination-extras .map-section {
+    padding: 22px;
+  }
+
+  .destination-extras .destination-map {
+    height: 320px;
+  }
 }
